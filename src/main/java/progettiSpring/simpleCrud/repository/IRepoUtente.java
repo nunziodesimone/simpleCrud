@@ -1,0 +1,17 @@
+package progettiSpring.simpleCrud.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.*;
+
+import progettiSpring.simpleCrud.model.Utente;
+
+@Repository
+public interface IRepoUtente extends JpaRepository<Utente, Integer> {
+	// save(T t)
+	// findAll()
+	//findById(int id)
+	public Utente findById(int id);
+	//deleteById(int id)
+	//existsById(int id)
+
+}
